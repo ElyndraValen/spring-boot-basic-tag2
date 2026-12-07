@@ -8,7 +8,7 @@
 
 ```bash
 # 1. Projekt entpacken
-cd spring-boot-basic-tag2
+cd spring-boot-basic-tag2-master   # bei git clone: spring-boot-basic-tag2
 
 # 2. Starten (automatisch alle Dependencies installieren)
 ./START.sh
@@ -21,7 +21,7 @@ cd spring-boot-basic-tag2
 
 ```cmd
 # 1. Projekt entpacken
-cd spring-boot-basic-tag2
+cd spring-boot-basic-tag2-master   # bei git clone: spring-boot-basic-tag2
 
 # 2. Starten
 mvn clean install
